@@ -1,0 +1,16 @@
+Block_ID,Start_Station,End_Station,Length_km,Signal_At_Start,Signal_At_End
+B1,S1,S2,12,Yes,Yes
+B2,S1,S3,25,Yes,Yes
+B3,S2,S3,15,Yes,Yes
+B4,S2,S4,18,Yes,Yes
+B5,S3,S4,10,Yes,Yes
+B6,S4,S5,8,Yes,Yes
+B7,S5,S6,7,Yes,Yes
+B8,S6,S7,6,Yes,Yes
+B9,S7,S8,9,Yes,Yes
+B10,S8,S9,5,Yes,Yes
+B11,S9,S10,11,Yes,Yes
+B12,S5,S10,12,Yes,Yes
+B13,S7,S8,7,Yes,Yes
+B14,S8,S9,4,Yes,Yes
+B15,S9,S10,13,Yes,Yes

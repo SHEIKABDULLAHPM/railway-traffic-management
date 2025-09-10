@@ -1,0 +1,26 @@
+{
+  "Train_Updates": [
+    {"Train_ID": 101, "Delay_Minutes": 10, "Platform": "S1-P1", "Platform_Status": "Occupied"},
+    {"Train_ID": 102, "Delay_Minutes": 0, "Platform": "S2-P2", "Platform_Status": "Free"},
+    {"Train_ID": 103, "Delay_Minutes": 15, "Platform": "S3-P3", "Platform_Status": "Occupied"},
+    {"Train_ID": 104, "Delay_Minutes": 5, "Platform": "S4-P1", "Platform_Status": "Occupied"},
+    {"Train_ID": 105, "Delay_Minutes": 2, "Platform": "S5-P4", "Platform_Status": "Free"},
+    {"Train_ID": 106, "Delay_Minutes": 0, "Platform": "S6-P2", "Platform_Status": "Free"},
+    {"Train_ID": 107, "Delay_Minutes": 7, "Platform": "S7-P1", "Platform_Status": "Occupied"},
+    {"Train_ID": 108, "Delay_Minutes": 3, "Platform": "S8-P3", "Platform_Status": "Occupied"},
+    {"Train_ID": 109, "Delay_Minutes": 0, "Platform": "S9-P2", "Platform_Status": "Free"},
+    {"Train_ID": 110, "Delay_Minutes": 12, "Platform": "S10-P1", "Platform_Status": "Occupied"}
+  ],
+  "Station_Status": [
+    {"Station_ID": "S1", "Available_Platforms": 2},
+    {"Station_ID": "S2", "Available_Platforms": 1},
+    {"Station_ID": "S3", "Available_Platforms": 3},
+    {"Station_ID": "S4", "Available_Platforms": 1},
+    {"Station_ID": "S5", "Available_Platforms": 4},
+    {"Station_ID": "S6", "Available_Platforms": 3},
+    {"Station_ID": "S7", "Available_Platforms": 1},
+    {"Station_ID": "S8", "Available_Platforms": 2},
+    {"Station_ID": "S9", "Available_Platforms": 3},
+    {"Station_ID": "S10", "Available_Platforms": 1}
+  ]
+}
